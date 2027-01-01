@@ -1,0 +1,14 @@
+# Learning a gate from two shuffled bags
+
+Two independently shuffled bags of n qubit Choi pairs and k extra matched examples of one gate give optimal delayed transpose process infidelity Θ(1/√(n(k+1))) uniformly for 0≤k≤n.
+
+Read README.md for the physical question. The proof follows this order.
+
+science/result.md — Stored examples and the scaling law
+science/spin.md — From permutations to spin gradients
+science/converse.md — The coherent matched-register converse
+science/receiver.md — A four-bag receiver
+
+The bags contain maximally entangled gate examples with one side uniformly permuted. The learner has unrestricted joint operations, no further calls and no postselection. The metric is normalized Choi overlap. Circuit size and worst-case diamond error are separate questions.
+
+Use learning/README.md for the background and the 30-step route, references/README.md for prior results and verification/README.md for the checks. Run python3 verification/check.py at the repository root.
